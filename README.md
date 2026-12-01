@@ -4,7 +4,7 @@
 - **University:** Altınbaş University
 - **Course:** CE101 – Algorithms and Computer Programming I
 - **Instructor:** Dr. Öğr. Üyesi F. Kuzey Edeş Huyal
-- **Repository:** https://github.com/hazzalylmzz/CE101-LeetCode-121-Final
+- **Repository:** https://github.com/hazalyilmaz20/CE101-LeetCode-121-Final
 
 ## Problem Description
 
